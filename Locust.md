@@ -56,7 +56,7 @@ locust -f --headless -u 1000 -r 100 --run-time 1h30m
 
 Running Distributed :
 
-          Once your application gets bigger, so do your test. After a while, a single machine can’t simulate the number of users you expect using your app. For that reason, we need to distribute load tests across multiple machines.
+Once your application gets bigger, so do your test. After a while, a single machine can’t simulate the number of users you expect using your app. For that reason, we need to distribute load tests across multiple machines.
 
   //Assume that you have your test script. You can start Locust on master node with this command 
   
