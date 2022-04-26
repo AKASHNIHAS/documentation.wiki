@@ -1,6 +1,4 @@
-                                                                 LOCUST 
-
-
+ 
 Locust is an open source load testing tool. The target of locust is load-testing web sites and checking number of concurrent users a system can handle.
 
 Distributed and Scalable :
@@ -18,11 +16,11 @@ Can test any system:
 
 Language :  
       
-       Test scenarios can be written in Python.
+Test scenarios can be written in Python.
 
 Installation :
     Install Python 3.6 or later
-    Locust can be installed using pip :    pip install locust
+    Locust can be installed using pip: pip install locust
 
 
 When run a  performance script locust automatically starts a server on http://localhost:8089 with a web interface.
@@ -31,21 +29,14 @@ Locust can also visualize the results as charts.
 
 Comparing with other tools :
     
-        In compare with Jmeter , Locust monitoring doesn’t take up so many of your machines resources. That why Locust has a great benefit over Jmeter. If you strong with Python or prefer coding over UI tests creation, then you can go with Locust .
-        
-       In compare to K6, locust scripts are written in python code,distributed and figuring out how many concurrent users a system can handle.
- 
-       When it comes to other tools ,need to spend time to setup the distributed mode.But in Locust,it is easy to setup,just spinup the master and mutiple worker nodes and you can initiate your tests on multiple systems.
-
+*In compare with Jmeter , Locust monitoring doesn’t take up so many of your machines resources.That why Locust has a great benefit over Jmeter. If you strong with Python or prefer coding over UI tests creation, then you can go with Locust .
+*In compare to K6, locust scripts are written in python code,distributed and figuring out how many concurrent users a system can handle.
+*When it comes to other tools ,need to spend time to setup the distributed mode.But in Locust,it is easy to setup,just spinup the master and mutiple worker nodes and you can initiate your tests on multiple systems.
      
+Getting Started:
 
-
-
-
-
-    
-    Locust test is a Python program. Save the code in a filenamed locustfile.py in your current directory and run locust.
-    Once you started the locust it opens web interface.
+Locust test is a Python program. Save the code in a filenamed locustfile.py in your current directory and run locust.
+Once you started the locust it opens web interface.
 
 Using the web UI is optional, can supply the load parameters on command line and get reports on the results in text form.
 
