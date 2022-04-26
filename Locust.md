@@ -75,12 +75,12 @@ Next,going to pull the image locustio/locust and going to run the locustfile.py-
 When we run this command,it gives the Container Id and it will open the port 8089 and we can interact with Web UI.
 
 Distributed Load testing in Docker :
-  For Distributing load testing in docker need to use docker compose.To run multiple workers you can use this command, example :
+For Distributing load testing in docker need to use docker compose.To run multiple workers you can use this command, example :
                        docker-compose up --scale worker=4
 
 Running in Kubernetes :
 
-       Locust supports running load tests on multiple machines.
+Locust supports running load tests on multiple machines.
 
 Running Locust in distributed mode :
   
@@ -92,13 +92,14 @@ Running Locust in distributed mode :
 The easiest way to run Locust on Kubernetes is to use a Helm chart
 
 Testing non-http systems :
-         Locust only comes with built-in support for HTTP/HTTPS but it can be extended to test almost any system like XML-RPC, gRPC.
-         Locust also support DB connection.
-         Can write a custom client class that uses whatever protocol you want:
+
+Locust only comes with built-in support for HTTP/HTTPS but it can be extended to test almost any system like XML-RPC, gRPC.
+Locust also support DB connection.
+Can write a custom client class that uses whatever protocol you want:
                http://docs.locust.io/en/latest/testing-other-systems.html
 
 Locust Monitoring with Grafana :
-    
-    Load tests with locust, export metrics instantly with Prometheus, and show the metrics we want in Grafana.
+
+ Load tests with locust, export metrics instantly with Prometheus, and show the metrics we want in Grafana.
          
          https://medium.com/devopsturkiye/locust-real-time-monitoring-with-grafana-66654bb4b32
